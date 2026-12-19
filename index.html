@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier Signal — Daily B2B Buying-Signal Feed | by FLINTTECH</title>
+<meta name="description" content="Frontier Signal delivers a daily feed of verified B2B buying signals — newly funded startups, product launches and GTM hiring — with ready-to-send outreach hooks.">
+<meta property="og:title" content="Frontier Signal — Daily B2B Buying-Signal Feed">
+<meta property="og:description" content="Verified funding, launch and GTM-hiring signals, every day, with outreach hooks ready to send.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c090b'/%3E%3Cg fill='none' stroke='%23f3ebe4' stroke-width='2'%3E%3Cpath d='M8 20a8 8 0 0 1 16 0'/%3E%3Cpath d='M4 20a12 12 0 0 1 24 0'/%3E%3C/g%3E%3Ccircle cx='16' cy='21' r='2.5' fill='%23f3ebe4'/%3E%3C/svg%3E">
+<style>
+  :root{--ink:#0c090b;--leather:#161114;--bone:#f3ebe4;--muted:#b9b3ae;--line:rgba(243,235,228,.16);--accent:#e8b45a;--ok:#8fd3a8}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ink);color:var(--bone);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(12,9,11,.92);backdrop-filter:blur(8px);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:15px}
+  .brand small{display:block;font-weight:500;letter-spacing:.18em;color:var(--muted);font-size:10px}
+  .nav nav{display:flex;gap:22px;align-items:center;font-size:14px}
+  .nav nav a{text-decoration:none;color:var(--muted)}
+  .nav nav a:hover{color:var(--bone)}
+  .btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700;text-decoration:none;border:1px solid var(--bone);transition:transform .12s ease,background .12s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--bone);color:var(--ink)}
+  .btn-ghost{background:transparent;color:var(--bone)}
+  .btn-sm{padding:9px 14px;font-size:14px}
+  .hero{padding:84px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .kicker{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+  h1{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-.02em;margin:0 0 20px}
+  .lead{font-size:19px;color:var(--muted);max-width:600px;margin:0 0 30px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .fine{margin-top:16px;font-size:13px;color:var(--muted)}
+  .stat-card{background:var(--leather);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .stat b{display:block;font-size:34px;letter-spacing:-.02em}
+  .stat span{color:var(--muted);font-size:13px}
+  .live{display:inline-flex;align-items:center;gap:8px;font:600 12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ok);margin-bottom:16px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(143,211,168,.6);animation:pulse 2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(143,211,168,0)}100%{box-shadow:0 0 0 0 rgba(143,211,168,0)}}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.015em;margin:0 0 12px}
+  .sub{color:var(--muted);max-width:720px;margin:0 0 32px}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--leather)}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:860px}
+  th,td{text-align:left;padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line)}
+  th{font:600 11px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);background:rgba(243,235,228,.03)}
+  tr:last-child td{border-bottom:0}
+  td.company{font-weight:700;white-space:nowrap}
+  .tag{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line)}
+  .tag.funding{color:#f1c77a;border-color:rgba(241,199,122,.4)}
+  .tag.launch{color:#9fc5ff;border-color:rgba(159,197,255,.4)}
+  .tag.hiring{color:#8fd3a8;border-color:rgba(143,211,168,.4)}
+  td.date{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+  td.sum{max-width:340px;color:#ddd5ce}
+  td.hook{max-width:320px;color:var(--muted);font-style:italic}
+  .src a{color:var(--bone);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+  .src small{display:block;color:var(--muted);margin-top:4px}
+  .proof-note{font-size:13px;color:var(--muted);margin-top:12px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--leather);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .card h3{margin:0 0 8px;font-size:18px}
+  .card p{margin:0;color:var(--muted)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .step{border-top:2px solid var(--bone);padding-top:14px}
+  .step::before{counter-increment:s;content:"0" counter(s);font:600 12px ui-monospace,Menlo,Consolas,monospace;color:var(--accent);letter-spacing:.2em}
+  .step h3{margin:8px 0 6px;font-size:17px}
+  .step p{margin:0;color:var(--muted);font-size:15px}
+  .pricing{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .plan{background:var(--leather);border:1px solid var(--line);border-radius:14px;padding:32px;display:flex;flex-direction:column}
+  .plan.featured{border-color:var(--bone)}
+  .plan .name{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+  .price{font-size:46px;font-weight:800;letter-spacing:-.02em;margin:10px 0 4px}
+  .price small{font-size:16px;color:var(--muted);font-weight:500}
+  .plan p.desc{color:var(--muted);margin:8px 0 18px}
+  .plan ul{list-style:none;padding:0;margin:0 0 26px}
+  .plan li{padding:8px 0 8px 26px;position:relative;border-bottom:1px dashed var(--line)}
+  .plan li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+  .plan .btn{text-align:center;margin-top:auto}
+  .faq details{border-bottom:1px solid var(--line);padding:16px 0}
+  .faq summary{cursor:pointer;font-weight:600;font-size:17px}
+  .faq p{color:var(--muted);margin:10px 0 0}
+  .final{text-align:center;padding:80px 0}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:52px}.cards,.steps{grid-template-columns:1fr 1fr}.pricing{grid-template-columns:1fr}.nav nav a.hide-m{display:none}}
+  @media (max-width:560px){.cards,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Frontier Signal home">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#f3ebe4" stroke-width="2"><path d="M8 20a8 8 0 0 1 16 0"/><path d="M4 20a12 12 0 0 1 24 0"/></g><circle cx="16" cy="21" r="2.5" fill="#f3ebe4"/></svg>
+      <span>Frontier Signal<small>by FLINTTECH</small></span>
+    </a>
+    <nav>
+      <a class="hide-m" href="#preview">Live signals</a>
+      <a class="hide-m" href="#how">How it works</a>
+      <a class="hide-m" href="#pricing">Pricing</a>
+      <a class="btn btn-primary btn-sm" href="#pricing">Get the feed</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="kicker">B2B Buying-Signal Engine</div>
+      <h1>Know which B2B companies are ready to buy — every morning.</h1>
+      <p class="lead">Frontier Signal scans public funding news, product launches and sales-hiring boards daily, filters out the noise, and delivers verified buying signals with a tailored outreach hook for each account. Built for outbound agencies, GTM teams and fractional CROs.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://buy.stripe.com/8x2eVd7CN0bpg3geTgg3602" rel="noopener">Start Growth Signal Feed — $1,500/mo</a>
+        <a class="btn btn-ghost" href="#preview">See today's live signals</a>
+      </div>
+      <p class="fine">Monthly subscription via Stripe · Cancel any time by email · Every signal links to its original public source.</p>
+    </div>
+    <aside class="stat-card" aria-label="Latest run stats">
+      <div class="live"><span class="dot"></span>Live feed · updated <span id="gen-date">today</span></div>
+      <div class="stat-grid">
+        <div class="stat"><b id="st-total">—</b><span>verified signals in the latest run</span></div>
+        <div class="stat"><b id="st-funding">—</b><span>funding rounds</span></div>
+        <div class="stat"><b id="st-launch">—</b><span>B2B launches</span></div>
+        <div class="stat"><b id="st-hiring">—</b><span>GTM hiring signals</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="preview">
+    <div class="wrap">
+      <div class="kicker">Today's Live Signal Preview</div>
+      <h2>Real signals from the latest automated run</h2>
+      <p class="sub">Pulled automatically from public sources such as TechCrunch, Tech.eu, SiliconANGLE, GeekWire, BetaKit, Hacker News “Launch HN” and We Work Remotely. Click any source to verify it yourself.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Company</th><th>Signal</th><th>Date</th><th>What happened</th><th>Outreach hook</th><th>Source</th></tr></thead>
+          <tbody id="signal-rows"></tbody>
+        </table>
+      </div>
+      <p class="proof-note" id="preview-note"></p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="kicker">Why signals</div>
+      <h2>Timing beats volume</h2>
+      <div class="cards">
+        <div class="card"><h3>Fresh capital</h3><p>Newly funded startups are staffing up and buying tools and services in the weeks after a round. We surface them the day the news breaks.</p></div>
+        <div class="card"><h3>New launches</h3><p>Companies launching products or coming out of stealth are actively looking for customers, partners and pipeline.</p></div>
+        <div class="card"><h3>GTM hiring</h3><p>A new Head of Sales, RevOps lead or batch of account executives means a team under pressure to fill pipeline fast.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="kicker">How it works</div>
+      <h2>Automated end to end</h2>
+      <div class="steps">
+        <div class="step"><h3>Collect</h3><p>Daily pulls from public funding, launch and hiring feeds — no logins, no scraped personal data.</p></div>
+        <div class="step"><h3>Filter</h3><p>Removes VC fund news, consumer fluff and duplicates, then matches against your ICP.</p></div>
+        <div class="step"><h3>Enrich</h3><p>Each account gets the signal type, date, summary, source link and a tailored one-line outreach hook.</p></div>
+        <div class="step"><h3>Deliver</h3><p>Your feed arrives daily as CSV, Slack or webhook. Full Outbound Engine adds ready-to-send email and X drafts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="kicker">Pricing</div>
+      <h2>Two plans. One daily feed of buyers.</h2>
+      <p class="sub">Billed monthly through Stripe. Start with the feed, or have the outbound drafts written for you.</p>
+      <div class="pricing">
+        <div class="plan">
+          <div class="name">Growth Signal Feed</div>
+          <div class="price">$1,500<small>/month</small></div>
+          <p class="desc">Daily verified B2B buying-signal feed for teams that run their own outbound.</p>
+          <ul>
+            <li>Newly funded startups, product launches and GTM hiring signals</li>
+            <li>Custom ICP filtering (industry, stage, region, signal type)</li>
+            <li>Ready-to-send outreach hook for every account</li>
+            <li>Source link on every row for verification</li>
+            <li>Delivery via CSV, Slack or webhook</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://buy.stripe.com/8x2eVd7CN0bpg3geTgg3602" rel="noopener">Subscribe — $1,500/mo</a>
+        </div>
+        <div class="plan featured">
+          <div class="name">Full Outbound Engine</div>
+          <div class="price">$2,500<small>/month</small></div>
+          <p class="desc">Everything in Growth Signal Feed, plus the daily outreach written for you.</p>
+          <ul>
+            <li>Everything in Growth Signal Feed</li>
+            <li>Custom multi-signal tracking (e.g. funded + hiring within 30 days)</li>
+            <li>Daily personalized outbound email drafts, ready to send</li>
+            <li>Daily personalized X drafts, ready to post or DM</li>
+            <li>Priority ICP tuning</li>
+          </ul>
+          <a class="btn btn-primary" href="https://buy.stripe.com/3cI3cv8GR4rF5oCdPcg3603" rel="noopener">Subscribe — $2,500/mo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="kicker">FAQ</div>
+      <h2>Questions</h2>
+      <details><summary>Where do the signals come from?</summary><p>Public sources only: startup and funding news feeds (TechCrunch, Crunchbase News, Tech.eu, SiliconANGLE, GeekWire, BetaKit, Sifted, AlleyWatch and press-release feeds), Hacker News Launch HN posts, and public sales and marketing job boards. Every row links back to its source.</p></details>
+      <details><summary>Can you filter to our ideal customer profile?</summary><p>Yes. Tell us your target industries, company stages, regions and which signal types matter, and the daily feed is filtered to match.</p></details>
+      <details><summary>How is the feed delivered?</summary><p>As a daily CSV, a Slack message, or a webhook into your CRM or automation tool — whichever you prefer.</p></details>
+      <details><summary>How do I cancel?</summary><p>Email us and your subscription is cancelled before the next monthly renewal.</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Put tomorrow's buyers in front of your team.</h2>
+      <p class="sub" style="margin-left:auto;margin-right:auto">Start with the daily feed, or let the Full Outbound Engine draft the outreach too.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-primary" href="https://buy.stripe.com/8x2eVd7CN0bpg3geTgg3602" rel="noopener">Growth Signal Feed — $1,500/mo</a>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/3cI3cv8GR4rF5oCdPcg3603" rel="noopener">Full Outbound Engine — $2,500/mo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Frontier Signal · by FLINTTECH</span>
+    <span>Signals are generated automatically from public sources and link to the original articles, posts and job listings.</span>
+  </div>
+</footer>
+
+<script>
+window.FRONTIER_SIGNALS = {"meta": {"brand": "Frontier Signal (by FLINTTECH)", "generated_at_utc": "2026-12-18T16:53:51+00:00", "lookback_days": {"funding_launch": 30, "hiring": 21, "launch_hn": 45}, "signal_count": 111, "by_type": {"funding": 29, "launch": 12, "hiring": 70}, "sources": {"TechCrunch Venture": {"items": 20, "error": null}, "TechCrunch Startups": {"items": 20, "error": null}, "TechCrunch Funding": {"items": 20, "error": null}, "Crunchbase News": {"items": 10, "error": null}, "Tech.eu": {"items": 20, "error": null}, "SiliconANGLE": {"items": 30, "error": null}, "GeekWire": {"items": 35, "error": null}, "BetaKit": {"items": 150, "error": null}, "Sifted": {"items": 24, "error": null}, "AlleyWatch": {"items": 10, "error": null}, "TechStartups": {"items": 20, "error": null}, "PR Newswire Venture Capital": {"items": 20, "error": null}, "We Work Remotely - Sales & Marketing": {"items": 508, "error": null}, "Hacker News (Launch HN)": {"items": 9, "error": null}}}, "signals": [{"company": "Sablefell", "signal_type": "funding", "signal_date": "2026-12-18", "summary": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI. Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a U...", "source": "Tech.eu", "source_url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/", "outreach_hook": "Congrats to Sablefell on its $7M pre-seed round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"}, {"company": "LionsBot", "signal_type": "funding", "signal_date": "2026-12-18", "summary": "Cleaning robot maker LionsBot raises $84.4M to expand development. Singapore-based autonomous cleaning robotics startup LionsBot International Pte. Ltd. announced Thursday that it has raised $84.4 million in a Series B2 funding round, backed by Germany’s Freudenberg Group. The funds follow the company’s B1 funding round in April 2025, which raised $21.4 million. LionsBot design", "source": "SiliconANGLE", "source_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/", "outreach_hook": "Congrats to LionsBot on its $84.4M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"}, {"company": "Savitar Enterprises", "signal_type": "funding", "signal_date": "2026-12-18", "summary": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities. Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-native operating s", "source": "SiliconANGLE", "source_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/", "outreach_hook": "Congrats to Savitar Enterprises on its $45M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"}, {"company": "Autofac Industries", "signal_type": "funding", "signal_date": "2026-12-18", "summary": "Former SpaceX welder raises $4.5M to automate fluid line manufacturing for rockets, reactors and data centers. Kent-based startup Autofac Industries, founded by a former SpaceX welder, raised $4.5 million to automate fluid line manufacturing for rockets, nuclear reactors and data centers.", "source": "GeekWire", "source_url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/", "outreach_hook": "Congrats to Autofac Industries on its $4.5M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"}, {"company": "SailPoint", "signal_type": "hiring", "signal_date": "2026-12-18", "summary": "SailPoint is hiring: Enterprise Account Executive-Minnesota", "source": "We Work Remotely - Sales & Marketing", "source_url": "https://weworkremotely.com/remote-jobs/sailpoint-enterprise-account-executive-minnesota?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs", "outreach_hook": "Saw SailPoint is hiring an Enterprise Account Executive - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."}, {"company": "XYO", "signal_type": "launch", "signal_date": "2026-12-17", "summary": "Blockchain company XYO unveils Chronicle black box for robots and AI agents. Blockchain infrastructure company XYO today unveiled XYO Chronicle, a software development kit designed to act as a black box for robots and artificial intelligence agents. Much like an aircraft’s flight recorder, Chronicle records and cryptographically signs a machine’s identity, software version, sen", "source": "SiliconANGLE", "source_url": "https://siliconangle.com/2026/12/17/blockchain-company-xyo-unveils-chronicle-black-box-for-robots-and-ai-agents/", "outreach_hook": "Saw XYO's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"}, {"company": "Black Kite", "signal_type": "launch", "signal_date": "2026-12-17", "summary": "Black Kite launches Post-Quantum Susceptibility Index to score vendor exposure. Third-party cyber risk management company Black Kite today launched the Post-Quantum Susceptibility Index, a score designed to show companies how exposed their vendors are to the threat of quantum computers breaking today’s encryption. The new index builds on the quantum readiness controls that Blac", "source": "SiliconANGLE", "source_url": "https://siliconangle.com/2026/12/17/black-kite-launches-post-quantum-susceptibility-index-to-score-vendor-exposure/", "outreach_hook": "Saw Black Kite's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"}, {"company": "garden3d", "signal_type": "hiring", "signal_date": "2026-12-17", "summary": "garden3d is hiring: Head of Marketing & Communications", "source": "We Work Remotely - Sales & Marketing", "source_url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs", "outreach_hook": "Saw garden3d is hiring a Head of Marketing & Communications - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."}]};
+(function(){
+  var D = window.FRONTIER_SIGNALS || {meta:{}, signals:[]};
+  var m = D.meta || {}, bt = m.by_type || {};
+  function set(id, v){ var el = document.getElementById(id); if (el && v !== undefined && v !== null) el.textContent = v; }
+  set("st-total", m.signal_count); set("st-funding", bt.funding); set("st-launch", bt.launch); set("st-hiring", bt.hiring);
+  if (m.generated_at_utc) {
+    var d = new Date(m.generated_at_utc);
+    set("gen-date", d.toLocaleString("en-US", {month:"short", day:"numeric", year:"numeric", hour:"numeric", minute:"2-digit", timeZone:"America/Chicago"}) + " CT");
+  }
+  var tb = document.getElementById("signal-rows");
+  function td(cls, text){ var e = document.createElement("td"); if (cls) e.className = cls; e.textContent = text || ""; return e; }
+  (D.signals || []).forEach(function(s){
+    var tr = document.createElement("tr");
+    tr.appendChild(td("company", s.company));
+    var t = document.createElement("td"); var tag = document.createElement("span"); tag.className = "tag " + s.signal_type; tag.textContent = s.signal_type; t.appendChild(tag); tr.appendChild(t);
+    tr.appendChild(td("date", s.signal_date));
+    var sum = (s.summary || ""); if (sum.length > 230) sum = sum.slice(0, 227).replace(/\s+\S*$/, "") + "…";
+    tr.appendChild(td("sum", sum));
+    tr.appendChild(td("hook", s.outreach_hook));
+    var src = document.createElement("td"); src.className = "src";
+    var a = document.createElement("a"); a.href = s.source_url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "View source ↗"; src.appendChild(a);
+    var sm = document.createElement("small"); sm.textContent = s.source || ""; src.appendChild(sm);
+    tr.appendChild(src);
+    tb.appendChild(tr);
+  });
+  set("preview-note", (D.signals || []).length + " of " + (m.signal_count || 0) + " signals from the latest run are shown here. Subscribers receive the full daily feed filtered to their ICP.");
+})();
+</script>
+</body>
+</html>
