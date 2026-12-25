@@ -1,17 +1,17 @@
 {
   "meta": {
     "brand": "Frontier Signal (by FLINTTECH)",
-    "generated_at_utc": "2026-12-24T12:52:44+00:00",
+    "generated_at_utc": "2026-12-25T12:54:02+00:00",
     "lookback_days": {
       "funding_launch": 30,
       "hiring": 21,
       "launch_hn": 45
     },
-    "signal_count": 77,
+    "signal_count": 72,
     "by_type": {
-      "funding": 16,
+      "funding": 14,
       "launch": 9,
-      "hiring": 52
+      "hiring": 49
     },
     "sources": {
       "TechCrunch Venture": {
@@ -63,7 +63,7 @@
         "error": null
       },
       "We Work Remotely - Sales & Marketing": {
-        "items": 399,
+        "items": 393,
         "error": null
       },
       "Hacker News (Launch HN)": {
@@ -74,6 +74,15 @@
   },
   "signals": [
     {
+      "company": "Chief Rebel",
+      "signal_type": "hiring",
+      "signal_date": "2026-12-24",
+      "summary": "Chief Rebel is hiring: Sales Development Representative (SDR) – Fintech",
+      "source": "We Work Remotely - Sales & Marketing",
+      "source_url": "https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "outreach_hook": "Saw Chief Rebel is hiring a Sales Development Representative - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
+    },
+    {
       "company": "GitLab",
       "signal_type": "hiring",
       "signal_date": "2026-12-24",
@@ -81,15 +90,6 @@
       "source": "We Work Remotely - Sales & Marketing",
       "source_url": "https://weworkremotely.com/remote-jobs/gitlab-public-sector-strategic-account-executive-fsi?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "outreach_hook": "Saw GitLab is hiring a Public Sector Strategic Account Executive, FSI - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
-    },
-    {
-      "company": "Qualtrics",
-      "signal_type": "hiring",
-      "signal_date": "2026-12-24",
-      "summary": "Qualtrics is hiring: Enterprise Account Executive",
-      "source": "We Work Remotely - Sales & Marketing",
-      "source_url": "https://weworkremotely.com/remote-jobs/qualtrics-enterprise-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "outreach_hook": "Saw Qualtrics is hiring an Enterprise Account Executive - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
     },
     {
       "company": "BionIT",
@@ -119,22 +119,13 @@
       "outreach_hook": "Congrats to Supernovas - Afterwind on its €750,000 round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
     },
     {
-      "company": "Abstract Security",
-      "signal_type": "launch",
-      "signal_date": "2026-12-22",
-      "summary": "Abstract Security launches Agentic Detection and Response to stop cyberattacks run by AI agents. Security operations company Abstract Security Inc. today launched Abstract Agentic Detection and Response, a new offering designed to detect and stop cyberattacks run by artificial intelligence agents. Also launching are three offerings aimed at security teams that are under pressur",
-      "source": "SiliconANGLE",
-      "source_url": "https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/",
-      "outreach_hook": "Saw Abstract Security's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
-    },
-    {
-      "company": "XIOS/3",
+      "company": "Obin",
       "signal_type": "funding",
       "signal_date": "2026-12-22",
-      "summary": "Swedish startup XIOS/3 gets €12M in backing to reimagine vibe-coding outputs. Pretty much anyone can prompt an artificial intelligence tool to build and fire up a working application these days, but maintaining and scaling that AI-generated software is a completely different ball game. Enter XIOS/3 AB, a Swedish startup that wants to help developers create applications with AI ",
-      "source": "SiliconANGLE",
-      "source_url": "https://siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs/",
-      "outreach_hook": "Congrats to XIOS/3 on its €12M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
+      "summary": "Obin Raises $28M to Help Insurers and Asset Managers Do More Without Ceding Control. Most financial institutions can only examine a fraction of the risks sitting on their books. The obvious answer is AI, but regulators, auditors, and boards will not accept a black box. One team that built AI at Google and JPMorgan believes the fix lies in who owns the intelligence, not just how",
+      "source": "AlleyWatch",
+      "source_url": "https://www.alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/",
+      "outreach_hook": "Congrats to Obin on its $28M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
     },
     {
       "company": "Unqork",
@@ -144,6 +135,15 @@
       "source": "PR Newswire Venture Capital",
       "source_url": "https://www.prnewswire.com/news-releases/unqork-launches-unqorkai-lifeboat-so-businesses-dont-have-to-shut-down-when-cyberattacks-strike-302973313.html",
       "outreach_hook": "Saw Unqork's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
+    },
+    {
+      "company": "XIOS/3",
+      "signal_type": "launch",
+      "signal_date": "2026-12-21",
+      "summary": "XIOS/3 Unveils the Format AI Will Write Software in, Instead of Code. €12m in backing from investors including Xcerion and M2 Asset Management, with support from Vinnova, Sweden's Innovation Agency. A new AI output format designed to solve cost, energy, and capacity problems facing GenAI and LLM companies. A public waitlist will open for early access, with...",
+      "source": "PR Newswire Venture Capital",
+      "source_url": "https://www.prnewswire.com/news-releases/xios3-unveils-the-format-ai-will-write-software-in-instead-of-code-302972766.html",
+      "outreach_hook": "Saw XIOS/3's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
     }
   ]
 }
