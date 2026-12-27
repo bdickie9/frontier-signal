@@ -1,17 +1,17 @@
 {
   "meta": {
     "brand": "Frontier Signal (by FLINTTECH)",
-    "generated_at_utc": "2026-12-25T12:54:02+00:00",
+    "generated_at_utc": "2026-12-27T19:44:20+00:00",
     "lookback_days": {
       "funding_launch": 30,
       "hiring": 21,
       "launch_hn": 45
     },
-    "signal_count": 72,
+    "signal_count": 63,
     "by_type": {
-      "funding": 14,
+      "funding": 10,
       "launch": 9,
-      "hiring": 49
+      "hiring": 44
     },
     "sources": {
       "TechCrunch Venture": {
@@ -63,11 +63,11 @@
         "error": null
       },
       "We Work Remotely - Sales & Marketing": {
-        "items": 393,
+        "items": 353,
         "error": null
       },
       "Hacker News (Launch HN)": {
-        "items": 7,
+        "items": 6,
         "error": null
       }
     }
@@ -110,15 +110,6 @@
       "outreach_hook": "Congrats to Crux on its $100M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
     },
     {
-      "company": "Supernovas - Afterwind",
-      "signal_type": "funding",
-      "signal_date": "2026-12-22",
-      "summary": "Supernovas - Afterwind secures over €750,000 in commercial partnerships [Sponsored]. Swedish startup Afterwind, founded by Julia Minici, has secured three commercial partnerships with leading global glass-fibre manufacturers, representing 1,500 tonnes of annual volume and more than €7...",
-      "source": "Tech.eu",
-      "source_url": "https://tech.eu/2026/12/22/supernovas-afterwind-secures-over-750-000-in-commercial-partnerships/",
-      "outreach_hook": "Congrats to Supernovas - Afterwind on its €750,000 round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
-    },
-    {
       "company": "Obin",
       "signal_type": "funding",
       "signal_date": "2026-12-22",
@@ -137,13 +128,22 @@
       "outreach_hook": "Saw Unqork's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
     },
     {
-      "company": "XIOS/3",
+      "company": "Lenora Health",
+      "signal_type": "funding",
+      "signal_date": "2026-12-21",
+      "summary": "Lenora Health Raises $7.5M to Give Employers Control Over Runaway Healthcare Costs. Lorne Brown spent 15 years watching his company's healthcare bill climb every year while the care his people received got worse. The culprit, as he saw it, was an expense that passes from CEO to CFO to HR without anyone truly owning it. His new company takes that ownership on and accepts a condi",
+      "source": "AlleyWatch",
+      "source_url": "https://www.alleywatch.com/2026/12/lenora-health-mid-market-employer-health-plans-healthcare-costs-optimization-first-party-lorne-brown/",
+      "outreach_hook": "Congrats to Lenora Health on its $7.5M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
+    },
+    {
+      "company": "OpenAI",
       "signal_type": "launch",
       "signal_date": "2026-12-21",
-      "summary": "XIOS/3 Unveils the Format AI Will Write Software in, Instead of Code. €12m in backing from investors including Xcerion and M2 Asset Management, with support from Vinnova, Sweden's Innovation Agency. A new AI output format designed to solve cost, energy, and capacity problems facing GenAI and LLM companies. A public waitlist will open for early access, with...",
-      "source": "PR Newswire Venture Capital",
-      "source_url": "https://www.prnewswire.com/news-releases/xios3-unveils-the-format-ai-will-write-software-in-instead-of-code-302972766.html",
-      "outreach_hook": "Saw XIOS/3's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
+      "summary": "OpenAI launches Voyager with GPT-Ada, giving select companies access to its most advanced internal AI capabilities. OpenAI is giving a select group of companies and researchers access to AI capabilities it previously reserved for its own teams, marking a shift in how the ChatGPT maker distributes its most advanced technology. Today, OpenAI introduced Voyager, a program […]",
+      "source": "TechStartups",
+      "source_url": "https://techstartups.com/2026/12/21/openai-launches-voyager-with-gpt-ada-giving-select-companies-access-to-its-most-advanced-internal-ai-capabilities/",
+      "outreach_hook": "Saw OpenAI's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
     }
   ]
 }
