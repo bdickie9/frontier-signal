@@ -1,17 +1,17 @@
 {
   "meta": {
     "brand": "Frontier Signal (by FLINTTECH)",
-    "generated_at_utc": "2026-12-27T19:44:20+00:00",
+    "generated_at_utc": "2026-12-28T12:59:15+00:00",
     "lookback_days": {
       "funding_launch": 30,
       "hiring": 21,
       "launch_hn": 45
     },
-    "signal_count": 63,
+    "signal_count": 62,
     "by_type": {
       "funding": 10,
       "launch": 9,
-      "hiring": 44
+      "hiring": 43
     },
     "sources": {
       "TechCrunch Venture": {
@@ -63,7 +63,7 @@
         "error": null
       },
       "We Work Remotely - Sales & Marketing": {
-        "items": 353,
+        "items": 342,
         "error": null
       },
       "Hacker News (Launch HN)": {
