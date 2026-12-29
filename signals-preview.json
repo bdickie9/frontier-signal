@@ -1,17 +1,17 @@
 {
   "meta": {
     "brand": "Frontier Signal (by FLINTTECH)",
-    "generated_at_utc": "2026-12-28T12:59:15+00:00",
+    "generated_at_utc": "2026-12-29T12:58:29+00:00",
     "lookback_days": {
       "funding_launch": 30,
       "hiring": 21,
       "launch_hn": 45
     },
-    "signal_count": 62,
+    "signal_count": 59,
     "by_type": {
-      "funding": 10,
-      "launch": 9,
-      "hiring": 43
+      "funding": 9,
+      "launch": 10,
+      "hiring": 40
     },
     "sources": {
       "TechCrunch Venture": {
@@ -63,7 +63,7 @@
         "error": null
       },
       "We Work Remotely - Sales & Marketing": {
-        "items": 342,
+        "items": 306,
         "error": null
       },
       "Hacker News (Launch HN)": {
@@ -74,31 +74,40 @@
   },
   "signals": [
     {
-      "company": "Chief Rebel",
+      "company": "Keeper Security",
       "signal_type": "hiring",
-      "signal_date": "2026-12-24",
-      "summary": "Chief Rebel is hiring: Sales Development Representative (SDR) – Fintech",
+      "signal_date": "2026-12-29",
+      "summary": "Keeper Security is hiring: Manager, Enterprise Business Development",
       "source": "We Work Remotely - Sales & Marketing",
-      "source_url": "https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "outreach_hook": "Saw Chief Rebel is hiring a Sales Development Representative - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
+      "source_url": "https://weworkremotely.com/remote-jobs/keeper-security-manager-enterprise-business-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "outreach_hook": "Saw Keeper Security is hiring a Manager, Enterprise Business Development - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
     },
     {
-      "company": "GitLab",
+      "company": "Zscaler",
       "signal_type": "hiring",
-      "signal_date": "2026-12-24",
-      "summary": "GitLab is hiring: Public Sector Strategic Account Executive, FSI",
+      "signal_date": "2026-12-29",
+      "summary": "Zscaler is hiring: Account Executive, Commercial - Chicago",
       "source": "We Work Remotely - Sales & Marketing",
-      "source_url": "https://weworkremotely.com/remote-jobs/gitlab-public-sector-strategic-account-executive-fsi?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "outreach_hook": "Saw GitLab is hiring a Public Sector Strategic Account Executive, FSI - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
+      "source_url": "https://weworkremotely.com/remote-jobs/zscaler-account-executive-commercial-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "outreach_hook": "Saw Zscaler is hiring an Account Executive, Commercial - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
     },
     {
-      "company": "BionIT",
+      "company": "Run Finance",
+      "signal_type": "launch",
+      "signal_date": "2026-12-28",
+      "summary": "Run Finance launches agentic AI platform to automate e-commerce finance without replacing existing ERPs. Run Finance, formerly known as Blue Onion, launched an agentic AI finance operations platform on Monday that automates accounting, transaction reconciliation, and profitability analysis for e-commerce and retail brands without requiring them to replace their existing enterpr",
+      "source": "TechStartups",
+      "source_url": "https://techstartups.com/2026/12/28/run-finance-launches-agentic-ai-platform-to-automate-e-commerce-finance-without-replacing-existing-erps/",
+      "outreach_hook": "Saw Run Finance's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
+    },
+    {
+      "company": "Aniai",
       "signal_type": "funding",
-      "signal_date": "2026-12-23",
-      "summary": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics. BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, about $7.2 million, in an early-stage round to expand into robotics and develop its next generation of prosthetics. Backers of the Series A round included existi",
-      "source": "SiliconANGLE",
-      "source_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
-      "outreach_hook": "Congrats to BionIT on its $7.2M Series A round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
+      "signal_date": "2026-12-28",
+      "summary": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint. Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. Aniai raises $15 million in a Series A round from DI Dongil, a South Korean industrial manufacturer New",
+      "source": "PR Newswire Venture Capital",
+      "source_url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+      "outreach_hook": "Congrats to Aniai on its $15M Series A round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
     },
     {
       "company": "Crux",
@@ -135,15 +144,6 @@
       "source": "AlleyWatch",
       "source_url": "https://www.alleywatch.com/2026/12/lenora-health-mid-market-employer-health-plans-healthcare-costs-optimization-first-party-lorne-brown/",
       "outreach_hook": "Congrats to Lenora Health on its $7.5M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
-    },
-    {
-      "company": "OpenAI",
-      "signal_type": "launch",
-      "signal_date": "2026-12-21",
-      "summary": "OpenAI launches Voyager with GPT-Ada, giving select companies access to its most advanced internal AI capabilities. OpenAI is giving a select group of companies and researchers access to AI capabilities it previously reserved for its own teams, marking a shift in how the ChatGPT maker distributes its most advanced technology. Today, OpenAI introduced Voyager, a program […]",
-      "source": "TechStartups",
-      "source_url": "https://techstartups.com/2026/12/21/openai-launches-voyager-with-gpt-ada-giving-select-companies-access-to-its-most-advanced-internal-ai-capabilities/",
-      "outreach_hook": "Saw OpenAI's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
     }
   ]
 }
