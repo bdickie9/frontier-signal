@@ -1,17 +1,17 @@
 {
   "meta": {
     "brand": "Frontier Signal (by FLINTTECH)",
-    "generated_at_utc": "2026-12-29T12:58:29+00:00",
+    "generated_at_utc": "2026-12-30T12:55:04+00:00",
     "lookback_days": {
       "funding_launch": 30,
       "hiring": 21,
       "launch_hn": 45
     },
-    "signal_count": 59,
+    "signal_count": 55,
     "by_type": {
       "funding": 9,
-      "launch": 10,
-      "hiring": 40
+      "launch": 8,
+      "hiring": 38
     },
     "sources": {
       "TechCrunch Venture": {
@@ -63,7 +63,7 @@
         "error": null
       },
       "We Work Remotely - Sales & Marketing": {
-        "items": 306,
+        "items": 295,
         "error": null
       },
       "Hacker News (Launch HN)": {
@@ -74,6 +74,42 @@
   },
   "signals": [
     {
+      "company": "Robbyant",
+      "signal_type": "funding",
+      "signal_date": "2026-12-29",
+      "summary": "Robbyant raises $890M to build a general-purpose robot ‘brain’. Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.” According to the announcement, the Series A funding round attracted more than",
+      "source": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+      "outreach_hook": "Congrats to Robbyant on its $890M Series A round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
+    },
+    {
+      "company": "Plastic Labs",
+      "signal_type": "funding",
+      "signal_date": "2026-12-29",
+      "summary": "Plastic Labs Raises $10M to Break the Context Bottleneck Facing AI Agents. Your AI agent could remember every word you have typed and still have no idea what you actually want. Plastic Labs ran into that problem while building an AI tutor, where knowing the student mattered as much as knowing the subject. Cofounder and CEO Vineeth Voruganti explains why memory is a reasoning pr",
+      "source": "AlleyWatch",
+      "source_url": "https://www.alleywatch.com/2026/12/plastic-labs-ai-agent-memory-continual-learning-honcho-infrastructure-vineeth-voruganti/",
+      "outreach_hook": "Congrats to Plastic Labs on its $10M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
+    },
+    {
+      "company": "Sourcerer",
+      "signal_type": "funding",
+      "signal_date": "2026-12-29",
+      "summary": "Sourcerer raises $5.8M seed to build the autonomous supply chain. Backed by a16z speedrun, Sourcerer is building the first autonomous supply chain to intelligently facilitate $30T of annual international trade SAN FRANCISCO, Dec. 29, 2026 /PRNewswire/ -- Sourcerer, the company building the autonomous supply chain, today announced a $5.8 million seed...",
+      "source": "PR Newswire Venture Capital",
+      "source_url": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html",
+      "outreach_hook": "Congrats to Sourcerer on its $5.8M seed round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
+    },
+    {
+      "company": "BrowserStack",
+      "signal_type": "hiring",
+      "signal_date": "2026-12-29",
+      "summary": "BrowserStack is hiring: Manager- Demand Generation",
+      "source": "We Work Remotely - Sales & Marketing",
+      "source_url": "https://weworkremotely.com/remote-jobs/browserstack-manager-demand-generation?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "outreach_hook": "Saw BrowserStack is hiring a Manager- Demand Generation - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
+    },
+    {
       "company": "Keeper Security",
       "signal_type": "hiring",
       "signal_date": "2026-12-29",
@@ -81,15 +117,6 @@
       "source": "We Work Remotely - Sales & Marketing",
       "source_url": "https://weworkremotely.com/remote-jobs/keeper-security-manager-enterprise-business-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "outreach_hook": "Saw Keeper Security is hiring a Manager, Enterprise Business Development - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
-    },
-    {
-      "company": "Zscaler",
-      "signal_type": "hiring",
-      "signal_date": "2026-12-29",
-      "summary": "Zscaler is hiring: Account Executive, Commercial - Chicago",
-      "source": "We Work Remotely - Sales & Marketing",
-      "source_url": "https://weworkremotely.com/remote-jobs/zscaler-account-executive-commercial-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "outreach_hook": "Saw Zscaler is hiring an Account Executive, Commercial - growing sales teams need pipeline fast; we deliver a daily list of accounts with fresh funding, launch and GTM-hiring signals."
     },
     {
       "company": "Run Finance",
@@ -110,24 +137,6 @@
       "outreach_hook": "Congrats to Aniai on its $15M Series A round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
     },
     {
-      "company": "Crux",
-      "signal_type": "funding",
-      "signal_date": "2026-12-23",
-      "summary": "Crux Raises $100M to Help Get More Power Projects Funded and Built. America needs far more power, and developers are lining up to build it. So why does financing a single project still mean stitching together investors who each play by different rules? One company watched a change in federal tax law create a market almost overnight, then spotted what that market badly lacked. W",
-      "source": "AlleyWatch",
-      "source_url": "https://www.alleywatch.com/2026/12/crux-clean-energy-capital-platform-energy-project-financing-transferable-tax-credits-debt-alfred-johnson/",
-      "outreach_hook": "Congrats to Crux on its $100M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
-    },
-    {
-      "company": "Obin",
-      "signal_type": "funding",
-      "signal_date": "2026-12-22",
-      "summary": "Obin Raises $28M to Help Insurers and Asset Managers Do More Without Ceding Control. Most financial institutions can only examine a fraction of the risks sitting on their books. The obvious answer is AI, but regulators, auditors, and boards will not accept a black box. One team that built AI at Google and JPMorgan believes the fix lies in who owns the intelligence, not just how",
-      "source": "AlleyWatch",
-      "source_url": "https://www.alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/",
-      "outreach_hook": "Congrats to Obin on its $28M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
-    },
-    {
       "company": "Unqork",
       "signal_type": "launch",
       "signal_date": "2026-12-22",
@@ -135,15 +144,6 @@
       "source": "PR Newswire Venture Capital",
       "source_url": "https://www.prnewswire.com/news-releases/unqork-launches-unqorkai-lifeboat-so-businesses-dont-have-to-shut-down-when-cyberattacks-strike-302973313.html",
       "outreach_hook": "Saw Unqork's launch - early pipeline comes from teams already feeling the problem; want a free 24-hour sample of companies showing buying signals in your category?"
-    },
-    {
-      "company": "Lenora Health",
-      "signal_type": "funding",
-      "signal_date": "2026-12-21",
-      "summary": "Lenora Health Raises $7.5M to Give Employers Control Over Runaway Healthcare Costs. Lorne Brown spent 15 years watching his company's healthcare bill climb every year while the care his people received got worse. The culprit, as he saw it, was an expense that passes from CEO to CFO to HR without anyone truly owning it. His new company takes that ownership on and accepts a condi",
-      "source": "AlleyWatch",
-      "source_url": "https://www.alleywatch.com/2026/12/lenora-health-mid-market-employer-health-plans-healthcare-costs-optimization-first-party-lorne-brown/",
-      "outreach_hook": "Congrats to Lenora Health on its $7.5M round - the next 90 days usually go to scaling pipeline; want a daily feed of B2B accounts showing fresh buying signals for the GTM team?"
     }
   ]
 }
